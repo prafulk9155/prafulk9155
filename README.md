@@ -2,12 +2,12 @@
 
 # 👋 Hi, I'm Praful Kumar
 
-### 🚀 Full-Stack Engineer • AI Explorer • Product Builder
+### 🚀 Full-Stack Engineer • LLM Integration • Search Systems
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+scalable+full-stack+applications;Exploring+AI%2FML+integration;Passionate+about+clean+architecture;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+scalable+full-stack+applications;Shipping+LLM+features+in+real+products;Search+with+Elasticsearch+%26+Tantivy;Self-hosting+on+cloud+VMs+with+Docker;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="What I work on" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praful-kumar-38b96b1b0/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://prafulstack.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/praful-kumar-38b96b1b0/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prafulstack.netlify.app)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prafulk9155@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=prafulk9155&style=for-the-badge&color=blueviolet)](https://github.com/prafulk9155)
 
@@ -17,24 +17,40 @@
 
 ## 🧭 About Me
 
+Full-stack engineer with **4+ years** of experience, currently at **Taxmann Technologies** in New Delhi. I build production web apps with React, Angular, Node.js and FastAPI, add search and LLM features to them, and run my own projects on a self-hosted cloud server.
+
 ```javascript
 const praful = {
-    location: "India 🇮🇳",
-    role: "Full-Stack Developer",
-    focus: ["End-to-End Systems", "AI/ML Integration", "Scalable Architecture"],
-    interests: ["Startups", "SaaS", "Developer Tools"],
-    currentlyLearning: ["Redux", "Redis", "Docker", "Kubernetes", "AWS"],
+    location: "New Delhi, India 🇮🇳",
+    role: "Full-Stack Engineer",
+    focus: ["End-to-End Systems", "LLM Integration", "Search", "Self-Hosted Infra"],
+    interests: ["SaaS", "Developer Tools", "EdTech"],
+    currentlyLearning: ["Agentic AI", "RAG", "Kubernetes", "Redux"],
     philosophy: "Consistency beats talent when talent stops learning",
-    workingOn: "Building things that actually ship 🚀"
 };
 ```
 
 ### 💡 What I Do
 
-- 🧩 **Design & Build** end-to-end systems — from frontend to backend to deployment
-- 🤖 **Integrate AI/ML** capabilities into real-world products
-- ⚙️ **Optimize** for performance, scalability, and clean architecture
-- 📈 **Create** solutions for startups, SaaS platforms, and developer tools
+- 🧩 **Full-stack products:** React, Next.js and Angular frontends on Node.js and FastAPI APIs
+- 🤖 **LLM features:** chatbots that answer from product data, AI search, and automatic fallback between Cerebras, Groq and Gemini
+- 🔎 **Search:** full-text search with Elasticsearch, plus tooling for Tantivy indexes
+- ☁️ **Infrastructure:** Docker, Nginx and Caddy on cloud VMs, with a dev → staging → production release flow
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[ClearFrame](https://github.com/prafulk9155/clearframe)** | Removes unwanted objects and overlays from images and videos in the browser, using OpenCV or LaMa AI inpainting | FastAPI · OpenCV · ONNX Runtime · Docker |
+| **[Tantivy Viewer](https://github.com/prafulk9155/tantivy-index-viewer)** | Web GUI to browse, search and edit Tantivy search indexes | React · TypeScript · Material UI · Zustand |
+| **[Claude Brain](https://github.com/prafulk9155/claude-brain)** | Keeps notes and session history from AI coding tools in plain markdown, with a CLI and desktop app | Python · Shell · PowerShell |
+| **Exam-prep platform** 🔒 | Test series, current affairs and study material behind one login, with AI-generated mock tests | React · Node.js · FastAPI · MariaDB · MongoDB |
+| **AI product chatbot** 🔒 | One embeddable chatbot for many products that answers only from each product's own data | Node.js · MariaDB · Cerebras · Groq · Gemini |
+| **Real-time messaging app** 🔒 | One-to-one chat with read receipts, presence and file sharing | Next.js · Socket.IO · Redis · MongoDB |
+
+<sub>🔒 Private repository. More on my <a href="https://prafulstack.netlify.app">portfolio</a>.</sub>
 
 ---
 
@@ -42,102 +58,83 @@ const praful = {
 
 <div align="center">
 
-### Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### Frontend
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
-### Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![JWT / SSO](https://img.shields.io/badge/JWT%20%2F%20SSO-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-### Databases
+### AI & LLM
+![Cerebras](https://img.shields.io/badge/Cerebras-F15A29?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+
+### Databases & Search
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Tantivy](https://img.shields.io/badge/Tantivy-B7410E?style=for-the-badge)
 
-### AI/ML & Data Science
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+### Cloud & DevOps
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-C74634?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### Tools & Platforms
+### Desktop & Tools
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge)
 
 ### Currently Exploring
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-6E56CF?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prafulk9155&show_icons=true&theme=radical&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=prafulk9155&theme=radical&hide_border=true" alt="GitHub streak" />
 
-<img width="49%" src="https://streak-stats.demolab.com?user=prafulk9155&theme=radical&hide_border=true" />
+[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=prafulk9155&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B6B)](https://github.com/prafulk9155)
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prafulk9155&layout=compact&theme=radical&hide_border=true" />
-
-</div>
-
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=prafulk9155&theme=radical&no-frame=true&no-bg=true&row=1&column=7)](https://github.com/prafulk9155)
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Praful's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=prafulk9155&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B6B)](https://github.com/prafulk9155)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://github.com/prafulk9155/prafulk9155/blob/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-## 💼 Developer Tools
-
-<div align="center">
-
-[![Codeium](https://img.shields.io/badge/Codeium-Profile-09B6A2?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACbSURBVHgBnZLBDcIwDEVt0glyADboCN0ERugI3YAR2gm6ATswAhtkhG5A+SkIQlJa8aSTZf/n2FYMwAOYgBfwBm7AFGMHfIE5fB1wB1bgC+yAK7AH1hg74Ay8w9cBZ+AUvg44A8fwdcAZOISvA87AKXwdcAYu4euAM3ANXwecgVv4OuAM3MPXAWfgEb4OOAPP8P8DXoENcAY+wA7YAn8BPKZJzVhqBvwAAAAASUVORK5CYII=)](https://codeium.com/profile/praful-kumar-90574)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prafulk9155/prafulk9155/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/prafulk9155/prafulk9155/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph" />
+</picture>
 
 </div>
 
@@ -145,25 +142,12 @@ const praful = {
 
 <div align="center">
 
-### 💭 Developer Quote
+*"Make it work, make it right, make it fast."* **— Kent Beck**
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### 🤝 Let's Build Something Together!
 
-</div>
+Open to collaboration on SaaS, developer tools and AI products. [Say hello](mailto:prafulk9155@gmail.com) 👋
 
----
-
-<div align="center">
-
-### ✨ *"First make it work. Then make it right. Then make it fast."*
-**— Kent Beck**
-
----
-
-### 🤝 Let's Build Something Amazing Together!
-
-*Thanks for stopping by — always open to collaboration and exciting projects* 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="" />
 
 </div>
