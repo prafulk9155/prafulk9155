@@ -127,6 +127,8 @@ const praful = {
 
 <div align="center">
 
+<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D view of my GitHub contributions over the last year" />
+
 <img src="https://streak-stats.demolab.com?user=prafulk9155&theme=radical&hide_border=true" alt="GitHub streak" />
 
 [![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=prafulk9155&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B6B)](https://github.com/prafulk9155)
