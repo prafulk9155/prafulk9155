@@ -46,11 +46,11 @@ const praful = {
 |---|---|---|
 | **[Career Copilot](https://github.com/prafulk9155/career-copilot)** | Agentic AI that scores a resume against a job description, tailors it without inventing skills, drafts the outreach email and waits for human approval | TypeScript · LangGraph.js · MCP · MySQL · Docker |
 | **[Pulse](https://github.com/prafulk9155/share-app)** | Real-time one-to-one chat with read receipts, presence, chat requests, file sharing and a live posts feed | Next.js · TypeScript · Socket.IO · Redis · MongoDB |
+| **[AI Product Chatbot](https://github.com/prafulk9155/ai-chatbot)** | One embeddable chatbot for many products that answers only from each product's own data, with automatic LLM fallback | Node.js · MariaDB · SSE · Cerebras · Groq · Gemini |
 | **[ClearFrame](https://github.com/prafulk9155/clearframe)** | Removes unwanted objects and overlays from images and videos in the browser, using OpenCV or LaMa AI inpainting | FastAPI · OpenCV · ONNX Runtime · Docker |
 | **[Tantivy Viewer](https://github.com/prafulk9155/tantivy-index-viewer)** | Web GUI to browse, search and edit Tantivy search indexes | React · TypeScript · Material UI · Zustand |
 | **[Claude Brain](https://github.com/prafulk9155/claude-brain)** | Keeps notes and session history from AI coding tools in plain markdown, with a CLI and desktop app | Python · Shell · PowerShell |
 | **Exam-prep platform** 🔒 | Test series, current affairs and study material behind one login, with AI-generated mock tests | React · Node.js · FastAPI · MariaDB · MongoDB |
-| **AI product chatbot** 🔒 | One embeddable chatbot for many products that answers only from each product's own data | Node.js · MariaDB · Cerebras · Groq · Gemini |
 
 <sub>🔒 Private repository. More on my <a href="https://prafulstack.netlify.app">portfolio</a>.</sub>
 
