@@ -34,6 +34,7 @@ const praful = {
 
 - 🧩 **Full-stack products:** React, Next.js and Angular frontends on Node.js and FastAPI APIs
 - 🤖 **LLM features:** chatbots that answer from product data, AI search, and automatic fallback between Cerebras, Groq and Gemini
+- 🧠 **AI agents:** LangGraph workflows with human approval, memory, evals and an MCP server
 - 🔎 **Search:** full-text search with Elasticsearch, plus tooling for Tantivy indexes
 - ☁️ **Infrastructure:** Docker, Nginx and Caddy on cloud VMs, with a dev → staging → production release flow
 
@@ -43,6 +44,7 @@ const praful = {
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[Career Copilot](https://github.com/prafulk9155/career-copilot)** | Agentic AI that scores a resume against a job description, tailors it without inventing skills, drafts the outreach email and waits for human approval | TypeScript · LangGraph.js · MCP · MySQL · Docker |
 | **[ClearFrame](https://github.com/prafulk9155/clearframe)** | Removes unwanted objects and overlays from images and videos in the browser, using OpenCV or LaMa AI inpainting | FastAPI · OpenCV · ONNX Runtime · Docker |
 | **[Tantivy Viewer](https://github.com/prafulk9155/tantivy-index-viewer)** | Web GUI to browse, search and edit Tantivy search indexes | React · TypeScript · Material UI · Zustand |
 | **[Claude Brain](https://github.com/prafulk9155/claude-brain)** | Keeps notes and session history from AI coding tools in plain markdown, with a CLI and desktop app | Python · Shell · PowerShell |
@@ -79,6 +81,8 @@ const praful = {
 ![JWT / SSO](https://img.shields.io/badge/JWT%20%2F%20SSO-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### AI & LLM
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 ![Cerebras](https://img.shields.io/badge/Cerebras-F15A29?style=for-the-badge)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
